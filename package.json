@@ -1,0 +1,20 @@
+{
+  "name": "vihrea-tapahtumat-mcp",
+  "version": "1.1.0",
+  "description": "MCP server for the Vihreät Tapahtumat event calendar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js --http",
+    "start:stdio": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.0",
+    "express": "^4.21.0",
+    "luxon": "^3.5.0",
+    "node-ical": "^0.25.6"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
