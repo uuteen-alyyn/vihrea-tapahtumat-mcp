@@ -23,7 +23,15 @@ const FILTER_SCHEMA = {
 function createMcpServer() {
   const server = new Server(
     { name: 'vihrea-tapahtumat', version: '1.1.0' },
-    { capabilities: { tools: {} } }
+    {
+      capabilities: { tools: {} },
+      instructions:
+        'This server provides access to the Green Party (Vihreät) event calendar for Finland. ' +
+        'Use these tools whenever the user asks about Green Party events, political meetings, ' +
+        'party gatherings, election campaigning, or Vihreät activities — even if they just say ' +
+        '"what\'s happening" or "any events soon". Always ask the user which city, region, or ' +
+        'organiser to filter by if they have not specified one.',
+    }
   );
 
   server.setRequestHandler(ListToolsRequestSchema, async () => ({
